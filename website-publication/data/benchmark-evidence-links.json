@@ -4950,6 +4950,66 @@
           "role": "public-measurement-extract"
         }
       ]
+    },
+    "qwen35-sweprefix-w4a8-gdnw8a8-ascend-tp2-mtp2-gdnfusion-c1-20261202": {
+      "run_ids": [
+        "2bedf90ed1ee4ab7b01385a8f5b9ff5a"
+      ],
+      "links": [
+        {
+          "path": "website-publication/data/leaderboard_frontier_swe_evidence.json.publication.json",
+          "kind": "blob",
+          "role": "public-measurement-extract"
+        }
+      ]
+    },
+    "qwen35-sweprefix-w4a8-gdnw8a8-ascend-tp2-mtp2-gdnfusion-c2-20261202": {
+      "run_ids": [
+        "ca672c45641347be9dc86d753f4a1187"
+      ],
+      "links": [
+        {
+          "path": "website-publication/data/leaderboard_frontier_swe_evidence.json.publication.json",
+          "kind": "blob",
+          "role": "public-measurement-extract"
+        }
+      ]
+    },
+    "qwen35-sweprefix-w4a8-gdnw8a8-ascend-tp2-mtp2-gdnfusion-c4-20261202": {
+      "run_ids": [
+        "22778b893fe344b7b700b6968b85ff0e"
+      ],
+      "links": [
+        {
+          "path": "website-publication/data/leaderboard_frontier_swe_evidence.json.publication.json",
+          "kind": "blob",
+          "role": "public-measurement-extract"
+        }
+      ]
+    },
+    "qwen35-sweprefix-w4a8-gdnw8a8-ascend-tp2-mtp2-gdnfusion-c8-20261202": {
+      "run_ids": [
+        "80726f9a89c54dc68e5cdc290d9da5a4"
+      ],
+      "links": [
+        {
+          "path": "website-publication/data/leaderboard_frontier_swe_evidence.json.publication.json",
+          "kind": "blob",
+          "role": "public-measurement-extract"
+        }
+      ]
+    },
+    "qwen35-sweprefix-w4a8-gdnw8a8-ascend-tp2-mtp2-gdnfusion-c16-20261202": {
+      "run_ids": [
+        "169a4c271b7640d5af61bba51cfd4d08"
+      ],
+      "links": [
+        {
+          "path": "website-publication/data/leaderboard_frontier_swe_evidence.json.publication.json",
+          "kind": "blob",
+          "role": "public-measurement-extract"
+        }
+      ]
     }
   },
   "serving_plans": {

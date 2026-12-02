@@ -22,7 +22,7 @@
     "website-publication/data/b0-independent-rental-observations-v1.json": "d7e09a860a586c1cd3812330815be9f84b83b405bd17d3d66b1300746fa805ec",
     "website-publication/data/b0-mtp-kv-prefix-repair-v1/report.json": "d9a53879647e68302736b77d765aae23e0c4ebbf19ee7ee0f9d463a67f327591",
     "website-publication/data/b0-reference-compute-20261101.json": "0bf08fc21e5a934aae2a2d0cb955bc4d664f7891335a44ec6e725bc1502d2455",
-    "website-publication/data/benchmark-evidence-links.json": "f1686f63e30f8cbf9e71efae6be3d05896b7475e7291722b87784ea848663e07",
+    "website-publication/data/benchmark-evidence-links.json": "a65856871cf52c5038da38e46a42f8435453b6673c4ee71d41a73aa35ab62537",
     "website-publication/data/betterscale-dataset-validation-20261015/report.json": "d90c31ca03e1ed6c55571a6f4748228cd7d7e4c702906e880c1de68383818e6c",
     "website-publication/data/betterscale-dsv4-steps.json": "e7b79b59ded38b2e7c4e7dd9c4f984343175751197c1f6ab42eb23fb2ecbb6f8",
     "website-publication/data/betterscale-hle-20261015/report.json": "7acc1ef79a759bd58656e0674fefee22d79918352de24bd0ee5471e9aa7ae57f",
@@ -137,15 +137,15 @@
     "website-publication/data/leaderboard_betterscale_knee_evidence.json": "9a5593d141e9d0a288d710375d3b78658f0e87634d0773c2dc09a08bbaff4c41",
     "website-publication/data/leaderboard_betterscale_width_evidence.json": "9a5722fb3d706ceeee9c1480c7b01e1a22327fae36d54e12e875ec8b245d7926",
     "website-publication/data/leaderboard_compare.json": "8bf4be22ea9303729e5c0218ac1a6c386afd0f356c3ad644175c94716a8f1001",
-    "website-publication/data/leaderboard_frontier.json.publication.json": "00b15b27f404a0e587f0c5483e41076234fef437b83afc6ce215e9d093b3e121",
+    "website-publication/data/leaderboard_frontier.json.publication.json": "ccbb271316d2d4487b5a901564b4db5da747a4cb10d244557c88887c7ec297c6",
     "website-publication/data/leaderboard_frontier.json.publication.part-000": "d7d387d021003ed74f662d7b85200ee2050a37df8adbacfb68fa18dd1fe536ee",
-    "website-publication/data/leaderboard_frontier.json.publication.part-001": "870533232a6c803772a3c923fcd4185dda94490f711a0938cea836e495527f6c",
+    "website-publication/data/leaderboard_frontier.json.publication.part-001": "a7d6f29e06319e57a7b7c16fb278af9b5f3fb7bcf68854d411bcb0bdf538ac81",
     "website-publication/data/leaderboard_frontier_dsv4_evidence.json": "1026eb58d3c68ae54f604a8c82b3bd78a922960ec5d00cb2a5f2fb9dc091c7f8",
     "website-publication/data/leaderboard_frontier_evidence.json": "6aa7b39a0764b80b821d42b3fd6b8b35a310309c872a36f83109edfd2a9d5cdd",
     "website-publication/data/leaderboard_frontier_expert_evidence.json": "d3d9f88c242f62436509d4ecc5562637adcb05a2b7d42c4657645646a77c85be",
     "website-publication/data/leaderboard_frontier_native_20261013_evidence.json": "e5f878eb6993942040128081e45a15bb10e17a71dcce78f21f414f314d56cf4b",
-    "website-publication/data/leaderboard_frontier_swe_evidence.json.publication.json": "2a714a7ea040bb0e82b78912ac5cc743e7e5bdd1da3b6059ccb5e8f92083a82d",
-    "website-publication/data/leaderboard_frontier_swe_evidence.json.publication.part-000": "136f26f47b6e7ea385db784717640dcfc863a20c9b8c4568c9e63b073c511a24",
+    "website-publication/data/leaderboard_frontier_swe_evidence.json.publication.json": "b227b71f06485df49c55cb34eac968e25c7db184404853d3ae2f444ece9828a2",
+    "website-publication/data/leaderboard_frontier_swe_evidence.json.publication.part-000": "f2ba702423a3716dcf2449906205980d4f401699613a34358da1d2726380ce4e",
     "website-publication/data/leaderboard_historical.json.publication.json": "da51f00e28c90e2b02879f9b113fd63d6be67b76f18e78f2c4632dfb314cb1b3",
     "website-publication/data/leaderboard_historical.json.publication.part-000": "61447af9e733dccdae5df9ed3b95f1a889f38a2a1e9c45df61071425a1ca000f",
     "website-publication/data/leaderboard_mod_attributions.json": "f835f4d1e417362a6ad2fe0922462509ceda432279ab148a5bddee829bc19b77",
@@ -451,7 +451,7 @@
       "storage_paths": [
         "website-publication/data/benchmark-evidence-links.json"
       ],
-      "sha256": "f1686f63e30f8cbf9e71efae6be3d05896b7475e7291722b87784ea848663e07",
+      "sha256": "a65856871cf52c5038da38e46a42f8435453b6673c4ee71d41a73aa35ab62537",
       "snapshot_publication_status": "changed-since-snapshot"
     },
     {
@@ -1488,7 +1488,7 @@
         "website-publication/data/leaderboard_frontier.json.publication.part-000",
         "website-publication/data/leaderboard_frontier.json.publication.part-001"
       ],
-      "sha256": "a44d3dc1144a29eefd81555517cefe52f1f5bdeb73c9912343cd59745bcee6da",
+      "sha256": "9c64a7f9dcc75b57be09fc7aea81580f6a54ac80bc6d30ffd3d2180c3b8df8d0",
       "snapshot_publication_status": "changed-since-snapshot"
     },
     {
@@ -1534,7 +1534,7 @@
         "website-publication/data/leaderboard_frontier_swe_evidence.json.publication.json",
         "website-publication/data/leaderboard_frontier_swe_evidence.json.publication.part-000"
       ],
-      "sha256": "e93f4a61e5b224027af52832839c19dbe2f4d8401813162f2a4fa6d7aa7b9da0",
+      "sha256": "81493bf1fe39c7e9e6a29498ebb69d14d27511eddc59ca6c07dbadda05a38dec",
       "snapshot_publication_status": "changed-since-snapshot"
     },
     {
@@ -3847,6 +3847,38 @@
       "target": "/data/whk/campaign-20261202/logs/b2k4-1202_metrics.tsv",
       "consumers": [
         "website-publication/data/leaderboard_frontier_swe_evidence.json.publication.json"
+      ],
+      "benchmark_path": null,
+      "resolution": "unmapped-embedded-path"
+    },
+    {
+      "target": "/data/whk/campaign-20261202/logs/gdn-1202_20261202T112209Z.log",
+      "consumers": [
+        "website-publication/data/leaderboard_frontier_swe_evidence.json.publication.json"
+      ],
+      "benchmark_path": null,
+      "resolution": "unmapped-embedded-path"
+    },
+    {
+      "target": "/data/whk/campaign-20261202/logs/gdn-1202_20261202T112209Z_server.log",
+      "consumers": [
+        "website-publication/data/leaderboard_frontier_swe_evidence.json.publication.json"
+      ],
+      "benchmark_path": null,
+      "resolution": "unmapped-embedded-path"
+    },
+    {
+      "target": "/data/whk/campaign-20261202/logs/gdn-1202_metrics.tsv",
+      "consumers": [
+        "website-publication/data/leaderboard_frontier_swe_evidence.json.publication.json"
+      ],
+      "benchmark_path": null,
+      "resolution": "unmapped-embedded-path"
+    },
+    {
+      "target": "/data/whk/gdn_decode_opt/shadow",
+      "consumers": [
+        "website-publication/data/leaderboard_frontier.json.publication.json"
       ],
       "benchmark_path": null,
       "resolution": "unmapped-embedded-path"
@@ -7557,6 +7589,7 @@
       "target": "https://github.com/vLLM-HUST/vllm-ascend-quant-hust",
       "consumers": [
         "website-publication/data/ecosystem.json",
+        "website-publication/data/leaderboard_frontier.json.publication.json",
         "website-publication/data/plugin-workshop-metadata.json",
         "website-publication/data/repository-portfolio.json",
         "website:ecosystem-archive.html",
@@ -9543,6 +9576,13 @@
     },
     {
       "target": "https://github.com/vLLM-HUST/vllm-hust-benchmark/blob/main/reports/qwen35-w4a8-gdnw8a8-tp2-a8w4compact-20261202/README.md",
+      "consumers": [
+        "website-publication/data/leaderboard_frontier.json.publication.json"
+      ],
+      "resolution": "literal-external-link-not-fetched"
+    },
+    {
+      "target": "https://github.com/vLLM-HUST/vllm-hust-benchmark/blob/main/reports/qwen35-w4a8-gdnw8a8-tp2-gdnfusion-20261202/README.md",
       "consumers": [
         "website-publication/data/leaderboard_frontier.json.publication.json"
       ],
@@ -22626,7 +22666,7 @@
   ],
   "counts": {
     "publication_bindings": 305,
-    "references": 1511,
+    "references": 1516,
     "releases": 33,
     "assets": 478
   }
