@@ -4890,6 +4890,66 @@
           "role": "public-measurement-extract"
         }
       ]
+    },
+    "qwen35-sweprefix-w4a8-gdnw8a8-ascend-tp2-mtp2-a8w4compact-c1-20261202": {
+      "run_ids": [
+        "62632b735bf2407b9d19ebae5948566b"
+      ],
+      "links": [
+        {
+          "path": "website-publication/data/leaderboard_frontier_swe_evidence.json.publication.json",
+          "kind": "blob",
+          "role": "public-measurement-extract"
+        }
+      ]
+    },
+    "qwen35-sweprefix-w4a8-gdnw8a8-ascend-tp2-mtp2-a8w4compact-c2-20261202": {
+      "run_ids": [
+        "f9ef95c5e17148989be16ec6ffc963e6"
+      ],
+      "links": [
+        {
+          "path": "website-publication/data/leaderboard_frontier_swe_evidence.json.publication.json",
+          "kind": "blob",
+          "role": "public-measurement-extract"
+        }
+      ]
+    },
+    "qwen35-sweprefix-w4a8-gdnw8a8-ascend-tp2-mtp2-a8w4compact-c4-20261202": {
+      "run_ids": [
+        "59ada5f9706a40c8b67b389bcdfe7639"
+      ],
+      "links": [
+        {
+          "path": "website-publication/data/leaderboard_frontier_swe_evidence.json.publication.json",
+          "kind": "blob",
+          "role": "public-measurement-extract"
+        }
+      ]
+    },
+    "qwen35-sweprefix-w4a8-gdnw8a8-ascend-tp2-mtp2-a8w4compact-c8-20261202": {
+      "run_ids": [
+        "e4cb8b844c234c01b59c2d88d18ca39e"
+      ],
+      "links": [
+        {
+          "path": "website-publication/data/leaderboard_frontier_swe_evidence.json.publication.json",
+          "kind": "blob",
+          "role": "public-measurement-extract"
+        }
+      ]
+    },
+    "qwen35-sweprefix-w4a8-gdnw8a8-ascend-tp2-mtp2-a8w4compact-c16-20261202": {
+      "run_ids": [
+        "aa21c3248498426da3285601c74b4360"
+      ],
+      "links": [
+        {
+          "path": "website-publication/data/leaderboard_frontier_swe_evidence.json.publication.json",
+          "kind": "blob",
+          "role": "public-measurement-extract"
+        }
+      ]
     }
   },
   "serving_plans": {
